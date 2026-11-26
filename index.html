@@ -16,7 +16,7 @@
 --><script>window.TIRIEL_CONFIG = {
   // Conversation requests. Set ONE of the two. While both are empty the forms validate,
   // then say plainly "Not sent" (nothing is sent anywhere).
-  contactEndpoint: "",  // HTTPS URL that accepts a JSON POST {name,email,company,interest,decision,page,consent,consentText,sentAt}
+  contactEndpoint: "https://formspree.io/f/mbgobzav",  // HTTPS URL that accepts a JSON POST {name,email,company,interest,decision,page,consent,consentText,sentAt}
                         // and answers 2xx on success. It must allow this site's origin (CORS). Success is shown only on 2xx.
   contactEmail: "",     // Alternative: an address. The visitor's email app opens with the request filled in.
   // Approved privacy notice (absolute URL). While empty, "Privacy notice" links open a marked placeholder.
